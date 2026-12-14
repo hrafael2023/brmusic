@@ -1,4 +1,4 @@
-# Music BR
+# brmusic
 
 Acervo da planilha **MUSICBR-FILES** (aba `MUSICBR`): artistas, discos, anos e número de músicas, com dashboard, capas e player vindos do Google Drive.
 

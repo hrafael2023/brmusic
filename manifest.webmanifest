@@ -1,7 +1,7 @@
 {
-  "name": "Music BR",
-  "short_name": "Music BR",
-  "description": "Acervo Music BR: artistas, discos e músicas, com player do Google Drive.",
+  "name": "brmusic",
+  "short_name": "brmusic",
+  "description": "Acervo brmusic: artistas, discos e músicas, com player do Google Drive.",
   "id": "./",
   "start_url": "./#/",
   "scope": "./",
