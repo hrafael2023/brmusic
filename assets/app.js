@@ -1775,19 +1775,42 @@
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
   }
-  // o navegador avisa quando dá para instalar: mostra o botão "Instalar" no topo
+  // "Instalar o app" fica sempre no menu de configurações (some só quando o site já está aberto como app).
+  // Se o navegador oferecer a instalação direta, usa; senão (iPhone, ou Chrome logo depois de desinstalar),
+  // mostra o passo a passo do aparelho.
   var pedidoInstalar = null;
+  var comoApp = function () {
+    return window.matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches || navigator.standalone === true;
+  };
+  $("#instalar").hidden = comoApp();
   window.addEventListener("beforeinstallprompt", function (e) {
     e.preventDefault();
     pedidoInstalar = e;
-    $("#instalar").hidden = false;
   });
+  function passosInstalar() {
+    var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    if (ios) return ["No Safari, toque no botão Compartilhar (o quadrado com a seta para cima).",
+                     "Escolha \u201cAdicionar à Tela de Início\u201d (role a lista se não aparecer).",
+                     "Toque em \u201cAdicionar\u201d. O ícone do Music BR aparece na tela inicial.",
+                     "No iPhone é preciso usar o Safari: outros navegadores podem não ter essa opção."];
+    if (/Android/.test(ua)) return ["No Chrome, toque no menu \u22ee (três pontinhos, no canto de cima).",
+                                    "Escolha \u201cInstalar app\u201d ou \u201cAdicionar à tela inicial\u201d.",
+                                    "Confirme em \u201cInstalar\u201d.",
+                                    "Se acabou de desinstalar e a opção não aparecer, feche o Chrome por completo, abra o site de novo e tente outra vez."];
+    return ["No Chrome ou no Edge, clique no ícone de instalar no fim da barra de endereço (um monitor com uma seta).",
+            "Ou abra o menu \u22ee e escolha \u201cTransmitir, salvar e compartilhar\u201d \u2192 \u201cInstalar página como app\u201d.",
+            "No Safari do Mac: menu Arquivo \u2192 \u201cAdicionar ao Dock\u201d."];
+  }
   $("#instalar").addEventListener("click", function () {
-    if (!pedidoInstalar) return;
-    pedidoInstalar.prompt();
-    pedidoInstalar.userChoice.then(function () { pedidoInstalar = null; $("#instalar").hidden = true; });
+    if (pedidoInstalar) {
+      pedidoInstalar.prompt();
+      pedidoInstalar.userChoice.then(function () { pedidoInstalar = null; });
+      return;
+    }
+    $("#in-passos").innerHTML = passosInstalar().map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
+    $("#dlg-instalar").showModal();
   });
-  window.addEventListener("appinstalled", function () { $("#instalar").hidden = true; });
+  window.addEventListener("appinstalled", function () { pedidoInstalar = null; });
 
   // altura do topo (muda entre desktop e celular): os cabeçalhos fixos de listas param logo abaixo dele
   function medirTopo() { document.documentElement.style.setProperty("--topo-h", $(".topo").offsetHeight + "px"); }
