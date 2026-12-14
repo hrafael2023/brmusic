@@ -43987,7 +43987,39 @@
 "genero": "masculino",
 "fonte": "nome (IBGE)",
 "estimativa": true
+},
+"Caio Fonseca": {
+"genero": "masculino",
+"fonte": "nome (IBGE)",
+"estimativa": true
+},
+"DJ Ramonstro": {
+"genero": "desconhecido"
+},
+"Fosco": {
+"genero": "desconhecido"
+},
+"Gatos Feios": {
+"genero": "desconhecido"
+},
+"Lourenço Rebetez": {
+"genero": "masculino",
+"fonte": "nome (IBGE)",
+"estimativa": true
+},
+"Rafael Pondé": {
+"genero": "masculino",
+"fonte": "nome (IBGE)",
+"estimativa": true
+},
+"Relikia": {
+"genero": "desconhecido"
+},
+"Zaina Woz": {
+"genero": "feminino",
+"fonte": "nome (IBGE)",
+"estimativa": true
 }
 },
-"gerado": "2026-12-08T22:51:13Z"
+"gerado": "2026-12-14T14:29:38Z"
 }

@@ -65345,7 +65345,37 @@
 "inicio": null,
 "fim": null,
 "fonte": "musicbrainz-busca"
-}
 },
-"gerado": "2026-12-08T22:51:09Z"
+"Caio Fonseca": null,
+"DJ Ramonstro": null,
+"Fosco": null,
+"Gatos Feios": null,
+"Lourenço Rebetez": {
+"mbid": "22ffbf8e-c6d3-47f8-a009-39fc998d7fdc",
+"nome": "Lourenço Rebetez",
+"tipo": "Person",
+"pais": "BR",
+"genero_mb": "male",
+"area": "Brazil",
+"area_inicio": "Brazil",
+"inicio": null,
+"fim": null,
+"fonte": "musicbrainz-busca"
+},
+"Rafael Pondé": {
+"mbid": "4d36c9df-91a3-4815-836a-2e76ccd562fb",
+"nome": "Rafael Pondé",
+"tipo": "Person",
+"pais": "BR",
+"genero_mb": "male",
+"area": "Brazil",
+"area_inicio": null,
+"inicio": null,
+"fim": null,
+"fonte": "musicbrainz-busca"
+},
+"Relikia": null,
+"Zaina Woz": null
+},
+"gerado": "2026-12-14T14:29:33Z"
 }

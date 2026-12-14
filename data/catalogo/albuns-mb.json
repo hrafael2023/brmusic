@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-08T22:51:37Z",
+"gerado": "2026-12-14T14:31:01Z",
 "semente": 2026,
 "albuns": [
 {
@@ -273607,6 +273607,125 @@
 "disco_id": "e0f6927c",
 "artista": "Cornucópia Desvairada",
 "disco": "Fogaréu",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "8790f05f",
+"artista": "JB de Carvalho",
+"disco": "O Rei Da Macumba Na Onda Jovem",
+"ano": 1969,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "79cba6b8",
+"artista": "Caio Fonseca",
+"disco": "Espectro Concreto",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "04f9409f",
+"artista": "Continental Combo",
+"disco": "Continental Combo",
+"ano": 2005,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "de564486",
+"artista": "Continental Combo",
+"disco": "Cósmica Conexão",
+"ano": 2019,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "cb99680e",
+"artista": "DJ Ramonstro",
+"disco": "Funks Provenientes De Outra Dimensão, Realidade, Linha Do Tempo, Universo, Éon, Frequência, កាឡាក់ស៊ី, Etc",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "5570f4a4",
+"artista": "Fosco",
+"disco": "Ecoar",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "e6b64db5",
+"artista": "Gatos Feios",
+"disco": "Eu Sou Produto",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "413927da",
+"artista": "Hurtmold",
+"disco": "Sessões Selo Sesc #17_ Hurtmold",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "f44cf4fa",
+"artista": "Lourenço Rebetez",
+"disco": "Língua Geral",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "e0db8715",
+"artista": "Maurício Pereira",
+"disco": "O Dia da Girafa",
+"ano": 2026,
+"mb": {
+"mbid": "181f0b90-106b-4418-917e-b26b178be44e",
+"titulo": "O dia da girafa",
+"primeiro_lancamento": "2026-07-29",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "58896650-a96f-4d82-a207-2f613d43b80c"
+},
+"erro": null
+},
+{
+"disco_id": "dba6c812",
+"artista": "Rafael Pondé",
+"disco": "50 De Vida, 30 De Som",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "1c7f37ab",
+"artista": "Relespública",
+"disco": "As Canções Que Ela Não Ouviu",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "f6ae2830",
+"artista": "Relikia",
+"disco": "Realidade Cantada",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "8d7ca479",
+"artista": "Zaina Woz",
+"disco": "Vol 01, Club Edition",
 "ano": 2026,
 "mb": null,
 "erro": null
