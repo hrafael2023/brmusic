@@ -162,7 +162,7 @@
       var inicio = new Date(Date.now() - 10000).toISOString();
       var d = await ghApi("actions/workflows/criar-playlist.yml/dispatches", token, { method: "POST", body: JSON.stringify({
         ref: "main", inputs: { pedido: pedido, ref: ref }, return_run_details: true }) });
-      if (d.status === 403 || d.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar ações no music-br (Actions: Read and write)."), { token: true });
+      if (d.status === 403 || d.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar ações no brmusic (Actions: Read and write)."), { token: true });
       if (!d.ok) throw new Error("GitHub respondeu " + d.status + ".");
       ls(function () { localStorage.setItem(CHAVE_GH, token); });
       if ($("#pc-token-box")) $("#pc-token-box").hidden = true;
@@ -276,7 +276,7 @@
     try {
       var r = await ghApi("actions/workflows/playlist.yml/dispatches", token, { method: "POST", body: JSON.stringify({
         ref: "main", inputs: { acao: acao, id: pl.id, capa: acao === "capa" ? JSON.stringify(capaEscolhida) : "" } }) });
-      if (r.status === 403 || r.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar ações no music-br (Actions: Read and write)."), { token: true });
+      if (r.status === 403 || r.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar ações no brmusic (Actions: Read and write)."), { token: true });
       if (!r.ok) throw new Error("GitHub respondeu " + r.status + ".");
       ls(function () { localStorage.setItem(CHAVE_GH, token); });
       var p = pendentes().filter(function (e) { return e.id !== pl.id; });
@@ -1516,7 +1516,7 @@
   /* ---------- buscar novas inserções (manual) ----------
    * Dispara a Action "Atualizar catálogo" pela API do GitHub, acompanha até o fim
    * e espera o GitHub Pages servir o data/musicbr.json novo. O token fica só neste aparelho. */
-  var REPO = "hrafael2023/music-br";
+  var REPO = "hrafael2023/brmusic";
   var CHAVE_GH = "mbr-gh-token";
   var tokenGH = function () { return ls(function () { return localStorage.getItem(CHAVE_GH); }) || ""; };
   var espera = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
@@ -1577,14 +1577,14 @@
       passo(0);
       var shaDe = async function () {
         var r = await ghApi("commits/main", token);
-        if (r.status === 403 || r.status === 404) throw Object.assign(new Error("O token não tem acesso ao repositório music-br."), { token: true });
+        if (r.status === 403 || r.status === 404) throw Object.assign(new Error("O token não tem acesso ao repositório brmusic."), { token: true });
         if (!r.ok) throw new Error("GitHub respondeu " + r.status);
         return (await r.json()).sha;
       };
       var antes = await shaDe();
       var inicio = new Date(Date.now() - 10000).toISOString();
       var d = await ghApi("actions/workflows/atualizar.yml/dispatches", token, { method: "POST", body: JSON.stringify({ ref: "main", return_run_details: true }) });
-      if (d.status === 403 || d.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar a atualização. Edite o token no GitHub e dê a permissão Actions: Read and write no music-br."), { token: true });
+      if (d.status === 403 || d.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar a atualização. Edite o token no GitHub e dê a permissão Actions: Read and write no brmusic."), { token: true });
       if (!d.ok) throw new Error("GitHub respondeu " + d.status);
       ls(function () { localStorage.setItem(CHAVE_GH, token); });
       $("#at-token-box").hidden = true;

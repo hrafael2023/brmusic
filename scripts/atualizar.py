@@ -30,7 +30,7 @@ SAIDA = os.path.join(RAIZ, "data", "musicbr.json")
 
 
 def baixar() -> str:
-    req = urllib.request.Request(URL, headers={"User-Agent": "music-br-atualizar"})
+    req = urllib.request.Request(URL, headers={"User-Agent": "brmusic-atualizar"})
     with urllib.request.urlopen(req, timeout=120) as r:
         if "text/csv" not in r.headers.get("Content-Type", ""):
             sys.exit("A planilha não veio em CSV: ela precisa estar com 'Qualquer pessoa com o link: Leitor'.")
