@@ -26,7 +26,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MB = "https://musicbrainz.org/ws/2/"
 UA = "MusicBR-catalogo/0.1 (enriquecimento de acervo pessoal)"
 _ultimo = [0.0]
-CACHE_DIR = os.path.expanduser("~/.cache/music-br")
+CACHE_DIR = os.path.expanduser("~/.cache/brmusic")
 CACHE_DB = os.path.join(CACHE_DIR, "consultas.sqlite")
 _db = {"c": None}
 

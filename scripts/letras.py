@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Letras das músicas pelo LRCLIB (lrclib.net) — piloto de cobertura.
 
-As letras têm direito autoral: ficam SÓ no cache local (~/.cache/music-br/letras), nunca no repositório.
-Chave opcional do LRCLIB em ~/.config/music-br/lrclib-chave (aumenta o limite de consultas).
+As letras têm direito autoral: ficam SÓ no cache local (~/.cache/brmusic/letras), nunca no repositório.
+Chave opcional do LRCLIB em ~/.config/brmusic/lrclib-chave (aumenta o limite de consultas).
 
   python3 scripts/letras.py                  # piloto: 500 faixas sorteadas
   python3 scripts/letras.py --n 2000         # piloto maior
@@ -25,8 +25,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import playlist  # noqa: E402
 
 RAIZ = playlist.RAIZ
-CACHE = os.path.expanduser("~/.cache/music-br/letras")
-CHAVE = os.path.expanduser("~/.config/music-br/lrclib-chave")
+CACHE = os.path.expanduser("~/.cache/brmusic/letras")
+CHAVE = os.path.expanduser("~/.config/brmusic/lrclib-chave")
 API = "https://lrclib.net/api/"
 UA = "MusicBR/1.0"
 
@@ -63,7 +63,7 @@ def consulta(caminho, params):
             if e.code == 404:
                 return None
             if e.code == 401:
-                raise SystemExit("O LRCLIB recusou a chave (401). Confira o arquivo ~/.config/music-br/lrclib-chave.")
+                raise SystemExit("O LRCLIB recusou a chave (401). Confira o arquivo ~/.config/brmusic/lrclib-chave.")
             if e.code == 429 or e.code >= 500:
                 time.sleep(float(e.headers.get("Retry-After") or 2 * (t + 1)))
                 continue

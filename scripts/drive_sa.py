@@ -1,6 +1,6 @@
 """Acesso ao Google Drive com a conta de serviço do Music BR (somente leitura).
 
-A chave fica fora do repositório, em ~/.config/music-br/conta-servico.json
+A chave fica fora do repositório, em ~/.config/brmusic/conta-servico.json
 (ou no caminho da variável MUSICBR_CHAVE). Nunca coloque a chave no git.
 """
 import base64
@@ -15,7 +15,7 @@ from urllib.error import HTTPError
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import padding
 
-CHAVE = os.environ.get("MUSICBR_CHAVE", os.path.expanduser("~/.config/music-br/conta-servico.json"))
+CHAVE = os.environ.get("MUSICBR_CHAVE", os.path.expanduser("~/.config/brmusic/conta-servico.json"))
 ESCOPO = "https://www.googleapis.com/auth/drive.readonly"
 API = "https://www.googleapis.com/drive/v3/files"
 PASTA = "application/vnd.google-apps.folder"

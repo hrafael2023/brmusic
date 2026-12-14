@@ -5,7 +5,7 @@
      cada artista da planilha é casado pelo nome. Poucos minutos.
   2. Busca por nome no Wikidata para quem não casou (rápida).
   3. MusicBrainz só para o que sobrar, com 1 consulta por artista (a busca já traz tipo, gênero e origem).
-     Grava o progresso a cada 200 artistas e continua de onde parou (cache em ~/.cache/music-br).
+     Grava o progresso a cada 200 artistas e continua de onde parou (cache em ~/.cache/brmusic).
 Saída: data/catalogo/mb-artistas.json  (o gerador de playlists e o genero.py já leem mb-*.json)
 
   python3 scripts/artistas_lote.py            # etapas 1 a 3
