@@ -421,6 +421,7 @@
     var top = s.topDiscos.slice(0, 10).map(function (a) { return { nome: a.nome, discos: a.discos, link: urlArtista(a.nome) }; });
     app.innerHTML =
       '<section class="painel-box"><div class="abertura">' +
+      '<h1 class="h1-gradiente">Discografia<br>Brasileira</h1>' +
       '<form class="busca-grande" data-busca role="search" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>' +
       '<input type="search" name="q" placeholder="Artista, música, disco ou ano (1977, anos 70)" aria-label="Buscar no acervo"><button class="btn" type="submit">Buscar</button></form>' +
       "</div>" + kpis(s, true) + "</section>" +

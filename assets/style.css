@@ -122,6 +122,14 @@ main { max-width: var(--max); margin: 0 auto; padding: 24px var(--gutter) 64px; 
 
 /* ---------- abertura da home ---------- */
 .abertura { padding: 32px 48px 32px; background: var(--painel-2); }
+/* título grande em gradiente roxo → laranja (como a home do brfilms) */
+.abertura h1.h1-gradiente { margin: 0 0 28px; font-weight: 700; font-size: clamp(44px, 7vw, 96px); letter-spacing: -.05em; line-height: .92; }
+.h1-gradiente {
+  width: fit-content; max-width: 100%; padding-bottom: .08em;
+  background: linear-gradient(90deg, #5b21b6 0%, #8e2bb8 35%, #d9466f 68%, #f7931e 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+}
+@media (max-width: 560px) { .abertura h1.h1-gradiente { font-size: 12vw; } }
 .busca-grande { display: flex; max-width: 640px; border: 1px solid var(--linha-forte); background: var(--painel); border-radius: var(--raio); padding: 6px; }
 .busca-grande:focus-within { border-color: var(--tinta); }
 .busca-grande svg { width: 20px; height: 20px; margin: 0 4px 0 12px; align-self: center; color: var(--texto-3); }
