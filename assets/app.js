@@ -422,6 +422,7 @@
     app.innerHTML =
       '<section class="painel-box"><div class="abertura">' +
       '<h1 class="h1-gradiente">Discografia<br>Brasileira</h1>' +
+      '<p class="sub">Um acervo de ' + n(s.discos) + " discos brasileiros, de " + s.min + " a " + s.max + ": álbuns, EPs e singles de " + n(s.artistas) + " artistas, com " + n(s.musicas) + " músicas.</p>" +
       '<form class="busca-grande" data-busca role="search" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>' +
       '<input type="search" name="q" placeholder="Artista, música, disco ou ano (1977, anos 70)" aria-label="Buscar no acervo"><button class="btn" type="submit">Buscar</button></form>' +
       "</div>" + kpis(s, true) + "</section>" +
