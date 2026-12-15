@@ -876,7 +876,8 @@
       box.innerHTML = '<ol class="faixas">' + info.faixas.map(function (f, i) {
         return '<li data-i="' + i + '" data-id="' + f.id + '"><span class="n">' + (i + 1) + "</span><span>" + esc(nomeExibido(f, d.artista)) + '</span><span class="tam">' + (f.tam ? (f.tam / 1048576).toFixed(1).replace(".", ",") + " MB" : "") + "</span></li>";
       }).join("") + "</ol>";
-      $$("#faixas li").forEach(function (li) { li.onclick = function () { Player.tocar(d, info.faixas, Number(li.dataset.i)); }; });
+      // clicar na faixa que já está no player alterna play/pause; nas outras, toca
+      $$("#faixas li").forEach(function (li) { li.onclick = function () { if (Player.idAtual() === li.dataset.id) Player.alternar(); else Player.tocar(d, info.faixas, Number(li.dataset.i)); }; });
       $("#tocar-tudo").onclick = function () { Player.tocar(d, info.faixas, 0); };
       Player.marcar();
     }).catch(function (e) { box.innerHTML = '<div class="faixas-vazio">' + esc(e.message) + "</div>"; });
@@ -1355,8 +1356,8 @@
     function alternar() { if (audio.paused) audio.play().catch(function () {}); else audio.pause(); }
     function anterior() { if (i > 0) ir(i - 1); }
     function proxima() { ir(i + 1); }
-    audio.addEventListener("play", function () { box.classList.add("tocando"); full.classList.add("tocando"); });
-    audio.addEventListener("pause", function () { box.classList.remove("tocando"); full.classList.remove("tocando"); });
+    audio.addEventListener("play", function () { box.classList.add("tocando"); full.classList.add("tocando"); document.body.classList.add("audio-tocando"); });
+    audio.addEventListener("pause", function () { box.classList.remove("tocando"); full.classList.remove("tocando"); document.body.classList.remove("audio-tocando"); });
     audio.addEventListener("ended", function () { if (i + 1 < fila.length) ir(i + 1); });
     // streaming falhou (ex.: acesso vencido no meio): tenta uma vez baixando o arquivo inteiro
     var streaming = false, tentouInteiro = false;
@@ -1402,7 +1403,7 @@
     }
     // a fila cresceu (shuffle do acervo): redesenha a janela e reativa "próxima"
     function atualizarFila() { if (lista && lista.rotulo) pintarJanela(); botoesNavegacao(); }
-    return { tocar: tocar, tocarLista: tocarLista, marcar: marcar, atualizarFila: atualizarFila, posicao: function () { return i; } };
+    return { tocar: tocar, tocarLista: tocarLista, marcar: marcar, alternar: alternar, idAtual: function () { return fila[i] ? fila[i].id : null; }, atualizarFila: atualizarFila, posicao: function () { return i; } };
   })();
 
   /* ---------- rotas ---------- */

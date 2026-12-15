@@ -239,6 +239,7 @@ table.lista { width: 100%; border-collapse: collapse; font-size: 14px; border-to
 .faixas li .tam { color: var(--texto-3); font-size: 12px; }
 .faixas li.atual { background: var(--dado-fraco); font-weight: 600; }
 .faixas li.atual .n, .faixas li.atual::after { color: var(--destaque); opacity: 1; }
+body.audio-tocando .faixas li.atual::after { content: ""; justify-self: end; width: 3px; height: 10px; border-left: 3px solid; border-right: 3px solid; } /* faixa tocando: ícone de pause (duas barras) */
 .faixas li.carregando-faixa .tam::after { content: " · carregando…"; }
 .faixas-vazio { padding: 22px 32px; color: var(--texto-3); border-top: 1px solid var(--linha); }
 .faixas-vazio .aviso-drive { margin: 0; }
