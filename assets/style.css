@@ -130,14 +130,14 @@ main { max-width: var(--max); margin: 0 auto; padding: 24px var(--gutter) 64px; 
   background: linear-gradient(90deg, #5b21b6 0%, #8e2bb8 35%, #d9466f 68%, #f7931e 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
 }
-@media (max-width: 560px) { .abertura h1.h1-gradiente { font-size: 12vw; } }
 .busca-grande { display: flex; max-width: 640px; border: 1px solid var(--linha-forte); background: var(--painel); border-radius: var(--raio); padding: 6px; }
 .busca-grande:focus-within { border-color: var(--tinta); }
 .busca-grande svg { width: 20px; height: 20px; margin: 0 4px 0 12px; align-self: center; color: var(--texto-3); }
 .busca-grande input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--texto); font: 16px var(--fonte); padding: 12px 10px; }
 .busca-grande .btn { padding: 0 22px; }
 .abertura .busca-grande { max-width: 720px; height: 66px; box-sizing: border-box; margin-top: 28px; }
-.abertura .sub { margin: 14px 0 0; font-size: clamp(16px, 1.6vw, 19px); color: var(--texto-2); max-width: 52ch; }
+.abertura .sub { margin: 14px 0 0; font-size: 17px; color: var(--texto-2); max-width: 52ch; }
+@media (max-width: 560px) { .abertura h1.h1-gradiente { font-size: 12vw; } .abertura .sub { font-size: 15px; } } /* subtítulo: 17px e 15px no celular, como no brstamps */
 .populares { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 14px; font-size: 13px; color: var(--texto-3); }
 .populares a { font-weight: 600; color: var(--tinta); }
 .populares a:hover { color: var(--destaque); }
