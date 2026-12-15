@@ -59,8 +59,8 @@ svg[viewBox="0 0 24 24"]:not([fill]) { fill: none; stroke: currentColor; stroke-
 
 /* ---------- topo ---------- */
 .topo { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--painel) 97%, transparent); border-bottom: 1px solid var(--linha); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-.topo-in { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); height: 64px; display: flex; align-items: center; gap: 22px; }
-.marca { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 700; letter-spacing: -.04em; color: var(--tinta); white-space: nowrap; }
+.topo-in { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); height: 60px; display: flex; align-items: center; gap: 8px; }
+.marca { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 700; letter-spacing: -.03em; color: var(--tinta); white-space: nowrap; }
 .marca:hover { color: var(--tinta); }
 .marca-ic { width: 32px; height: 32px; flex: none; }
 .voltar-linha { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
@@ -68,15 +68,28 @@ svg[viewBox="0 0 24 24"]:not([fill]) { fill: none; stroke: currentColor; stroke-
 .voltar { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px 0 10px; border: 1px solid var(--linha); background: var(--painel); border-radius: var(--raio); color: var(--texto-2); font-size: 13px; font-weight: 500; }
 .voltar svg { width: 16px; height: 16px; }
 .voltar:hover { border-color: var(--tinta); color: var(--tinta); }
-.menu { display: flex; gap: 2px; }
-.menu a { padding: 7px 11px; font-size: 14px; font-weight: 500; color: var(--texto-2); border-radius: var(--raio); white-space: nowrap; }
-.menu a:hover { color: var(--tinta); background: var(--painel-2); }
-.menu a.ativo { color: var(--tinta); font-weight: 600; box-shadow: inset 0 -2px 0 var(--tinta); border-radius: 0; }
-.busca-topo { margin-left: auto; display: flex; align-items: center; gap: 8px; width: min(320px, 30vw); border: 1px solid var(--linha); border-radius: var(--raio); padding: 0 10px; background: var(--painel); }
+/* menu, busca e botões do topo iguais aos do brfilms */
+.menu { display: flex; gap: 24px; margin-left: 24px; }
+.menu a { font-size: 14px; font-weight: 500; color: var(--texto); white-space: nowrap; }
+.menu a:hover { color: var(--tinta); }
+.menu a.ativo { font-weight: 700; color: var(--tinta); }
+.busca-topo { margin-left: auto; margin-right: 4px; display: flex; align-items: center; gap: 8px; width: 240px; height: 36px; border: 1px solid var(--linha); padding: 0 12px 0 11px; background: var(--painel); }
 .busca-topo:focus-within { border-color: var(--tinta); }
-.busca-topo svg { width: 16px; height: 16px; color: var(--texto-3); flex: none; }
-.busca-topo input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--texto); font: 14px var(--fonte); padding: 8px 0; }
-.acoes-topo { display: flex; gap: 6px; }
+.busca-topo svg { width: 15px; height: 15px; color: var(--texto-3); flex: none; stroke-width: 2.2; }
+.busca-topo input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--texto); font: 14px var(--fonte); padding: 0; -webkit-appearance: none; appearance: none; }
+.busca-topo input::placeholder { color: var(--texto-3); opacity: 1; }
+.acoes-topo { display: flex; gap: 8px; }
+.acoes-topo .quad { width: 40px; height: 40px; padding: 0; border-radius: 0; color: var(--texto); }
+.acoes-topo .quad svg { width: 19px; height: 19px; }
+/* menu do celular e tablet: ícone de hambúrguer que abre a lista das seções */
+.menu-movel { display: none; }
+.menu-movel summary { list-style: none; width: 40px; height: 40px; display: grid; place-content: center; gap: 4px; border: 1px solid var(--linha); background: var(--painel); cursor: pointer; }
+.menu-movel summary::-webkit-details-marker { display: none; }
+.menu-movel summary:hover { border-color: var(--tinta); }
+.menu-movel summary span { display: block; width: 18px; height: 2px; background: var(--tinta); }
+.menu-movel nav { position: absolute; left: 0; right: 0; top: 100%; display: flex; flex-direction: column; background: var(--painel); border-bottom: 1px solid var(--linha); box-shadow: 0 18px 30px rgba(10, 20, 15, .12); }
+.menu-movel nav a { padding: 16px 20px; border-top: 1px solid var(--linha); font-size: 16px; font-weight: 500; color: var(--texto); }
+.menu-movel nav a.ativo { font-weight: 700; color: var(--tinta); }
 .quad { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; min-width: 34px; padding: 0 8px; border: 1px solid var(--linha); background: var(--painel); border-radius: var(--raio); color: var(--texto-2); font-size: 13px; font-weight: 500; white-space: nowrap; }
 .quad svg { width: 17px; height: 17px; flex: none; }
 .quad:hover { border-color: var(--tinta); color: var(--tinta); }
@@ -299,8 +312,6 @@ footer b { color: var(--tinta); font-weight: 600; }
 
 /* ---------- responsivo ---------- */
 @media (max-width: 1060px) {
-  .busca-topo { display: none; }
-  .acoes-topo { margin-left: auto; }
   .kpis, .ficha-dados { grid-template-columns: repeat(2, 1fr); }
   .kpi:nth-child(3), .ficha-dados > div:nth-child(3) { border-left: 0; }
   .kpi:nth-child(n+3), .ficha-dados > div:nth-child(n+3) { border-top: 1px solid var(--linha); }
@@ -310,14 +321,16 @@ footer b { color: var(--tinta); font-weight: 600; }
 }
 /* celular e tablet (telas até 1024px ou qualquer tela de toque até 1366px): mesmas funções e layout */
 @media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) {
-  .topo-in { flex-wrap: wrap; height: auto; padding: 10px 16px 0; gap: 10px; }
-  .menu { order: 3; width: 100%; margin: 0 -4px; overflow-x: auto; }
-  .menu a { padding: 9px 10px; }
+  .topo-in { padding: 0 16px; }
+  .topo .menu { display: none; }
+  .menu-movel { display: block; }
+  .marca span { display: none; }
+  .busca-topo { flex: 1 1 auto; width: auto; min-width: 0; margin-left: 4px; }
   .quad span { display: none; }
   main { padding: 14px 12px 40px; }
   .painel-pad, .abertura { padding: 26px 18px; }
   .abertura { padding: 18px; }
-  input[type="search"]::placeholder { color: transparent; opacity: 0; }
+  input[type="search"]:not(#q)::placeholder { color: transparent; opacity: 0; }
   .secao-topo { padding: 20px 18px 16px; }
   .aviso-drive { margin: 0 18px 18px; }
   .filtros { padding: 0 18px 14px; }

@@ -1392,7 +1392,7 @@
     var h = location.hash.replace(/^#\/?/, "");
     var partes = h.split("?"), caminho = partes[0], params = new URLSearchParams(partes[1] || "");
     var seg = caminho.split("/");
-    $$(".menu a").forEach(function (a) { a.classList.toggle("ativo", a.dataset.rota === (seg[0] === "artista" ? "artistas" : seg[0] === "disco" ? "discos" : seg[0] === "playlist" ? "playlists" : seg[0])); });
+    $$(".menu a, .menu-movel a").forEach(function (a) { a.classList.toggle("ativo", a.dataset.rota === (seg[0] === "artista" ? "artistas" : seg[0] === "disco" ? "discos" : seg[0] === "playlist" ? "playlists" : seg[0])); });
     if (seg[0] !== "discos") $("#q").value = "";
     if (seg[0] === "discos") paginaDiscos(params);
     else if (seg[0] === "artistas") paginaArtistas(params);
@@ -1751,6 +1751,13 @@
   /* ---------- menu lateral (engrenagem) ---------- */
   var gaveta = $("#gaveta");
   $("#menu-btn").onclick = function () { pintarTema(); gaveta.showModal(); };
+  // menu do celular (<details>): fecha ao escolher uma seção, ao tocar fora ou com Esc
+  (function () {
+    var movel = $(".menu-movel"); if (!movel) return;
+    movel.addEventListener("click", function (e) { if (e.target.closest("nav a")) movel.open = false; });
+    document.addEventListener("click", function (e) { if (movel.open && !movel.contains(e.target)) movel.open = false; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") movel.open = false; });
+  })();
   $("#gaveta-x").onclick = function () { gaveta.close(); };
   gaveta.addEventListener("click", function (e) { if (e.target === gaveta) gaveta.close(); }); // clique fora fecha
   // itens que abrem outra janela: o menu fecha antes
