@@ -121,9 +121,10 @@ main { max-width: var(--max); margin: 0 auto; padding: 24px var(--gutter) 64px; 
 .selo.estilo { background: var(--dado-fraco); border-color: transparent; color: var(--tinta); }
 
 /* ---------- abertura da home ---------- */
-.abertura { padding: 32px 48px 32px; background: var(--painel-2); }
+/* mesmo box da home do brfilms: fundo branco, padding 56/48 e 451px de altura em 1280px */
+.abertura { padding: clamp(28px, 5vw, 56px) clamp(20px, 4vw, 48px); background: var(--painel); }
 /* título grande em gradiente roxo → laranja (como a home do brfilms) */
-.abertura h1.h1-gradiente { margin: 0 0 28px; font-weight: 700; font-size: clamp(44px, 7vw, 96px); letter-spacing: -.05em; line-height: .92; }
+.abertura h1.h1-gradiente { margin: 0 0 clamp(28px, 7.9vw, 101px); font-weight: 700; font-size: clamp(44px, 7vw, 96px); letter-spacing: -.05em; line-height: .92; }
 .h1-gradiente {
   width: fit-content; max-width: 100%; padding-bottom: .08em;
   background: linear-gradient(90deg, #5b21b6 0%, #8e2bb8 35%, #d9466f 68%, #f7931e 100%);
@@ -135,6 +136,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 24px var(--gutter) 64px; 
 .busca-grande svg { width: 20px; height: 20px; margin: 0 4px 0 12px; align-self: center; color: var(--texto-3); }
 .busca-grande input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--texto); font: 16px var(--fonte); padding: 12px 10px; }
 .busca-grande .btn { padding: 0 22px; }
+.abertura .busca-grande { max-width: 720px; height: 66px; box-sizing: border-box; }
 .populares { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 14px; font-size: 13px; color: var(--texto-3); }
 .populares a { font-weight: 600; color: var(--tinta); }
 .populares a:hover { color: var(--destaque); }
@@ -337,8 +339,7 @@ footer b { color: var(--tinta); font-weight: 600; }
   .busca-topo { flex: 1 1 auto; width: auto; min-width: 0; margin-left: 4px; }
   .quad span { display: none; }
   main { padding: 14px 12px 40px; }
-  .painel-pad, .abertura { padding: 26px 18px; }
-  .abertura { padding: 18px; }
+  .painel-pad { padding: 26px 18px; }
   input[type="search"]:not(#q)::placeholder { color: transparent; opacity: 0; }
   .secao-topo { padding: 20px 18px 16px; }
   .aviso-drive { margin: 0 18px 18px; }
