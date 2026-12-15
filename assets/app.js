@@ -883,7 +883,8 @@
   }
   // "03 - Artista - Música.mp3" → "Música" (tira número, extensão e o nome do artista repetido)
   function nomeFaixa(nome, artista) {
-    var t = desembaralha(nome).replace(/\.[a-z0-9]{2,4}$/i, "").replace(/^(.* \/ )?\d{1,3}(\s*[-.)_]\s*|\s+)/, "$1");
+    var t = desembaralha(nome).replace(/\.[a-z0-9]{2,4}$/i, "").replace(/^(.* \/ )?\d{1,3}(\s*[-.)_]\s*|\s+)/, "$1")
+      .replace(/^((?:.* \/ )?.+?)\s+[-–—]\s+\d{1,3}\s*[-.)–—]\s+(?=\D)/, "$1 - ");
     if (artista) {
       var m = t.match(/^(.* \/ )?(.+?)\s+[-–]\s+(.+)$/);
       if (m && norm(m[2]) === norm(artista)) t = (m[1] || "") + m[3];
@@ -938,17 +939,34 @@
   function baseFaixa(nome) {
     nome = desembaralha(nome);
     var sub = "", m = String(nome).match(/^(.* \/ )(.*)$/);
-    if (m) { sub = m[1]; nome = m[2]; }
+    if (m) { sub = m[1].replace(/(^| \/ )\d{1,3}\s*[-.)]\s+(?=\D)/g, "$1"); nome = m[2]; }
     nome = nome.replace(/\.[a-z0-9]{2,4}$/i, "").replace(/_+/g, " ")
-      .replace(/^\s*(?:(?:cd|disco|disc)\s*\d+\s*[-.]\s*)?(?:\d{1,2}[-.](?=\d))?\d{1,3}(?:\s*[-.)]\s*|\s+)/i, "").replace(/\s+/g, " ").trim();
-    return { sub: sub, nome: nome };
+      .replace(/^\s*(?:(?:cd|disco|disc)\s*\d+\s*[-.]\s*)?(?:\d{1,2}[-.](?=\d))?\d{1,3}(?:\s*[-.)]\s*|\s+)/i, "")
+      // número repetido: "01 - 1. Instante Zero", "01 - 0 - Vai Virando"
+      .replace(/^\d{1,3}\s*[-.)]\s+(?=.*[A-Za-zÀ-ÿ])/, "")
+      .replace(/\s+/g, " ").trim();
+    // "Artista - 01 - Música", "Artista - Álbum - 01 - Música": número da faixa depois de um prefixo
+    var p = nome.match(/^(.+?)\s+[-–—]\s+\d{1,3}\s*[-.)–—]\s+(\S.*)$/);
+    return { sub: sub, nome: nome, prefixo: p ? p[1] : null, resto: p ? p[2].replace(/^\d{1,3}\s*[-.)]\s+(?=.*[A-Za-zÀ-ÿ])/, "") : null };
+  }
+  // tira o prefixo antes do número: some inteiro quando é fixo no disco (artista, álbum, "Lado A")
+  // ou tem várias partes; se muda de faixa para faixa (coletânea), fica como "Artista - Música"
+  function tiraNumeroDoMeio(bases) {
+    var conta = {};
+    bases.forEach(function (b) { if (b.prefixo) conta[norm(b.prefixo)] = (conta[norm(b.prefixo)] || 0) + 1; });
+    bases.forEach(function (b) {
+      if (!b.prefixo) return;
+      var fixo = conta[norm(b.prefixo)] >= Math.max(2, bases.length * 0.3) || /\s[-–—]\s/.test(b.prefixo);
+      b.nome = fixo ? b.resto : b.prefixo + " - " + b.resto;
+    });
+    return bases;
   }
   function separa(nome) {
     var m = nome.match(/^(.+?)\s+[-–—]\s+(.+)$/);
     return m ? { art: m[1].trim(), mus: m[2].trim() } : null;
   }
   function nomesDoDisco(faixas, artistaDisco) {
-    var bases = faixas.map(function (f) { return baseFaixa(f.nome); });
+    var bases = tiraNumeroDoMeio(faixas.map(function (f) { return baseFaixa(f.nome); }));
     var partes = bases.map(function (b) { return separa(b.nome); });
     var nArt = norm(artistaDisco), contaArt = {}, contaMus = {}, comPrefixo = 0;
     partes.forEach(function (p) {
