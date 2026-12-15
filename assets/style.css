@@ -151,6 +151,10 @@ a.kpi:hover { background: var(--painel-2); color: inherit; }
 .kpi .r { display: flex; justify-content: space-between; font-size: 14px; color: var(--texto-2); }
 a.kpi .r::after { content: "→"; color: var(--texto-3); }
 .kpi .s { font-size: 12px; color: var(--texto-3); }
+/* home: faixa de números mais baixa, para o box (título + números) ter a altura do brstamps (535px em 1280px) */
+.abertura + .kpis .kpi { padding: 13px 24px; gap: 0; }
+.abertura + .kpis .kpi .v { font-size: 28px; }
+.abertura + .kpis .kpi .r, .abertura + .kpis .kpi .s { line-height: 1.3; }
 
 /* ---------- grade de discos em células ---------- */
 .grade-capas { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); border-top: 1px solid var(--linha); margin: 0 -1px -1px 0; }
