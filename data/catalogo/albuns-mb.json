@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-14T14:31:01Z",
+"gerado": "2026-12-16T19:35:57Z",
 "semente": 2026,
 "albuns": [
 {
@@ -273726,6 +273726,53 @@
 "disco_id": "8d7ca479",
 "artista": "Zaina Woz",
 "disco": "Vol 01, Club Edition",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "dfb64f89",
+"artista": "Sylvio Fraga",
+"disco": "Umbaum Neném",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "dec77d8a",
+"artista": "Évora",
+"disco": "O Silêncio Também Grita",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "8d7a1fb1",
+"artista": "Funeral Fuzz",
+"disco": "Unclaimed [SINGLE]",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "51faab58",
+"artista": "Tangolo Mangos",
+"disco": "Pedagios Y Caronas",
+"ano": 2026,
+"mb": {
+"mbid": "b48fa7cb-9d0b-40ae-95b9-03b0883be01e",
+"titulo": "PEDAGIOS Y CARONAS",
+"primeiro_lancamento": "2026-05-15",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "c28ffd8d-d4a8-4440-a5c0-95a692c1b36b"
+},
+"erro": null
+},
+{
+"disco_id": "a6d49f4f",
+"artista": "The Calysto Project",
+"disco": "Hiraeth",
 "ano": 2026,
 "mb": null,
 "erro": null

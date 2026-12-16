@@ -65375,7 +65375,32 @@
 "fonte": "musicbrainz-busca"
 },
 "Relikia": null,
-"Zaina Woz": null
+"Zaina Woz": null,
+"Funeral Fuzz": null,
+"Sylvio Fraga": {
+"mbid": "c002f399-c145-45d7-ba1e-3a111d71d933",
+"nome": "Sylvio Fraga",
+"tipo": "Person",
+"pais": "BR",
+"genero_mb": "male",
+"area": "Brazil",
+"area_inicio": null,
+"inicio": null,
+"fim": null,
+"fonte": "musicbrainz-busca"
 },
-"gerado": "2026-12-14T14:29:33Z"
+"Évora": {
+"mbid": "c0de9a4c-b646-48fe-9000-97d32c87ec71",
+"nome": "Evora",
+"tipo": null,
+"pais": null,
+"genero_mb": null,
+"area": null,
+"area_inicio": null,
+"inicio": null,
+"fim": null,
+"fonte": "musicbrainz-busca"
+}
+},
+"gerado": "2026-12-16T19:35:33Z"
 }

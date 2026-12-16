@@ -44019,7 +44019,20 @@
 "genero": "feminino",
 "fonte": "nome (IBGE)",
 "estimativa": true
+},
+"Funeral Fuzz": {
+"genero": "desconhecido"
+},
+"Sylvio Fraga": {
+"genero": "masculino",
+"fonte": "nome (IBGE)",
+"estimativa": true
+},
+"Évora": {
+"genero": "feminino",
+"fonte": "nome (IBGE)",
+"estimativa": true
 }
 },
-"gerado": "2026-12-14T14:29:38Z"
+"gerado": "2026-12-16T19:35:35Z"
 }
