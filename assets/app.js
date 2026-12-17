@@ -74,6 +74,13 @@
   }
   function acharPl(id) { return DB.playlists.filter(function (p) { return p.id === id; })[0]; }
   function mmss(s) { s = Math.round(s || 0); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+  var DURACOES = null; // duração de cada disco em segundos (carrega na primeira página de artista)
+  function carregarDuracoes() {
+    if (!DURACOES) DURACOES = fetch("data/duracoes.json?v=" + encodeURIComponent(DB.atualizado || ""))
+      .then(function (r) { return r.ok ? r.json() : { d: {} }; })
+      .then(function (j) { return j.d || {}; }, function () { DURACOES = null; return {}; });
+    return DURACOES;
+  }
   function duracaoTotal(s) {
     var m = Math.round((s || 0) / 60);
     return m >= 60 ? Math.floor(m / 60) + "h" + String(m % 60).padStart(2, "0") : m + " min";
@@ -733,7 +740,8 @@
       '<svg class="ic-aleatorio" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c2.2 0 3.6 1 4.8 2.8l2.4 4.4C14.9 16 16.3 17 18.5 17H21"/><path d="M3 17h3.5c2.2 0 3.6-1 4.8-2.8l.2-.4"/><path d="M15.2 9.2l.3-.4C16.7 7.6 17.6 7 18.5 7H21"/><path d="m18 4 3 3-3 3M18 14l3 3-3 3"/></svg>Shuffle</button>' +
       '<span class="acoes-msg" id="ouvir-msg" role="status"></span></div></div>' +
       '<div class="ficha-dados"><div><b>' + n(ds.length) + "</b><span>" + (ds.length === 1 ? "disco" : "discos") + "</span></div><div><b>" + n(mus) + "</b><span>músicas</span></div>" +
-      "<div><b>" + (periodo || "—") + "</b><span>período</span></div><div><b>" + n(ds.filter(function (d) { return d.tipo === "ÁLBUM"; }).length) + "</b><span>álbuns</span></div></div></section>" +
+      "<div><b>" + (periodo || "—") + "</b><span>período</span></div><div><b>" + n(ds.filter(function (d) { return d.tipo === "ÁLBUM"; }).length) + "</b><span>álbuns</span></div>" +
+      '<div><b id="a-tempo">…</b><span>tempo total</span></div></div></section>' +
       '<section class="painel-box"><div class="secao-topo"><div><h2>Discografia</h2></div></div>' +
       '<div class="filtros">' +
       '<select id="a-tipo" aria-label="Tipo">' + opt("", "Todos os tipos", tipo) + Object.keys(tiposArtista).sort(ordemTipos).map(function (k) { return opt(k, k, tipo); }).join("") + "</select>" +
@@ -748,6 +756,13 @@
       location.hash = urlArtista(nome) + (qs ? "?" + qs : "");
     }
     $("#ouvir-tudo").onclick = function () { ouvirTudo(nome, todos, this); };
+    // tempo total das músicas do artista: soma a duração dos discos (data/duracoes.json, do inventário do Drive)
+    carregarDuracoes().then(function (dur) {
+      var el = $("#a-tempo");
+      if (!el) return;
+      var seg = todos.reduce(function (t, d) { return t + (dur[d.id] || 0); }, 0);
+      el.textContent = seg ? duracaoTotal(seg) : "—";
+    });
     $("#a-tipo").onchange = function () { ir({ tipo: this.value }); };
     $("#a-ordem").onchange = function () { ir({ ordem: this.value === "recentes" ? "" : this.value }); };
     hidratarCapas();

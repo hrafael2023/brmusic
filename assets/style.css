@@ -238,7 +238,7 @@ table.lista { width: 100%; border-collapse: collapse; font-size: 14px; border-to
 .ficha-info .artista a:hover { color: var(--destaque); }
 .ficha-info .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 18px 0 22px; font-size: 14px; color: var(--texto-2); }
 .ficha-info .acoes { display: flex; gap: 8px; flex-wrap: wrap; }
-.ficha-dados { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--linha); }
+.ficha-dados { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--linha); }
 .ficha-dados > div { padding: 16px 24px; border-left: 1px solid var(--linha); }
 .ficha-dados > div:first-child { border-left: 0; }
 .ficha-dados b { display: block; font-size: 22px; letter-spacing: -.03em; color: var(--tinta); font-variant-numeric: tabular-nums; }
@@ -331,6 +331,7 @@ footer b { color: var(--tinta); font-weight: 600; }
   .kpis, .ficha-dados { grid-template-columns: repeat(2, 1fr); }
   .kpi:nth-child(3), .ficha-dados > div:nth-child(3) { border-left: 0; }
   .kpi:nth-child(n+3), .ficha-dados > div:nth-child(n+3) { border-top: 1px solid var(--linha); }
+  .ficha-dados > div:nth-child(5) { grid-column: 1 / -1; border-left: 0; } /* tempo total: linha inteira no celular */
   .paineis, .paineis.tres { grid-template-columns: 1fr; }
   .paineis > .painel { border-left: 0; }
   .paineis > .painel + .painel { border-top: 1px solid var(--linha); }

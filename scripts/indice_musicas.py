@@ -7,6 +7,9 @@ Formato compacto (carregado só quando alguém busca um texto):
 fim_do_id = 3 últimos caracteres do arquivo no Drive: ao clicar, o site lista a pasta do disco e acha a faixa por eles.
 artista_da_faixa só vem preenchido em coletâneas (VA).
 
+Também grava data/duracoes.json (tempo total de cada disco, em segundos, para a página do artista):
+  {"gerado": "...", "d": {id_do_disco: segundos, ...}}
+
   python3 scripts/indice_musicas.py
 """
 import gzip
@@ -27,11 +30,14 @@ def main():
     col = cat["colunas"]
     discos = {l[0]: dict(zip(col, l)) for l in cat["discos"]}
     inv = json.load(gzip.open(os.path.join(RAIZ, "data", "catalogo", "faixas-acervo.json.gz"), "rt", encoding="utf-8"))["discos"]
-    ids, pos, linhas = [], {}, []
+    ids, pos, linhas, dur = [], {}, [], {}
     for x in inv:
         d = discos.get(x["disco_id"])
         if not d:
             continue  # saiu da planilha
+        seg = sum(f.get("duracao") or 0 for f in x.get("faixas") or [] if not f.get("erro"))
+        if seg:
+            dur[x["disco_id"]] = round(seg)
         for f in x.get("faixas") or []:
             if f.get("erro") or not f.get("id") or not f.get("titulo"):
                 continue
@@ -43,6 +49,10 @@ def main():
     saida = os.path.join(RAIZ, "data", "musicas.json")
     json.dump({"gerado": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "discos": ids, "m": "\n".join(linhas)},
               open(saida, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    gerado = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    saida_dur = os.path.join(RAIZ, "data", "duracoes.json")
+    json.dump({"gerado": gerado, "d": dur}, open(saida_dur, "w", encoding="utf-8"), separators=(",", ":"))
+    print(f"duração de {len(dur)} discos · {os.path.getsize(saida_dur) / 1e3:.0f} KB · {os.path.relpath(saida_dur, RAIZ)}")
     bruto = os.path.getsize(saida)
     comp = len(gzip.compress(open(saida, "rb").read(), 9))
     print(f"{len(linhas)} músicas de {len(ids)} discos · {bruto / 1e6:.1f} MB ({comp / 1e6:.1f} MB comprimido) · {os.path.relpath(saida, RAIZ)}")
