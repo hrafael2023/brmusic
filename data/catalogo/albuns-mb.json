@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-16T19:35:57Z",
+"gerado": "2026-12-17T21:09:50Z",
 "semente": 2026,
 "albuns": [
 {
@@ -273773,6 +273773,38 @@
 "disco_id": "a6d49f4f",
 "artista": "The Calysto Project",
 "disco": "Hiraeth",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "5bfc7245",
+"artista": "Cidade Dormitório",
+"disco": "Cinema Bélico?",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "ff38bab3",
+"artista": "Turva Gris",
+"disco": "Por Entre Cinzas [EP]",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "e3b4cee4",
+"artista": "Racionais Mc's",
+"disco": "terradeninguem.com [EP]",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "6f17c364",
+"artista": "Lulina",
+"disco": "Sinuosa",
 "ano": 2026,
 "mb": null,
 "erro": null
