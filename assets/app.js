@@ -964,8 +964,10 @@
       .replace(/^\d{1,3}\s*[-.)]\s+(?=.*[A-Za-zÀ-ÿ])/, "")
       .replace(/\s+/g, " ").trim();
     // "Artista - 01 - Música", "Artista - Álbum - 01 - Música": número da faixa depois de um prefixo
-    var p = nome.match(/^(.+?)\s+[-–—]\s+\d{1,3}\s*[-.)–—]\s+(\S.*)$/);
-    return { sub: sub, nome: nome, prefixo: p ? p[1] : null, resto: p ? p[2].replace(/^\d{1,3}\s*[-.)]\s+(?=.*[A-Za-zÀ-ÿ])/, "") : null };
+    var p = nome.match(/^(.+?)\s+[-–—]\s+\d{1,3}\s*[-.)–—]\s+(\S.*)$/), soEspaco = false;
+    // "Artista - Disco - 01 Música": número seguido só de espaço (só vale se a maior parte do disco seguir o padrão)
+    if (!p) { p = nome.match(/^(.+?)\s+[-–—]\s+\d{1,3}\s+(?=[A-Za-zÀ-ÿ(])(\S.*)$/); soEspaco = !!p; }
+    return { sub: sub, nome: nome, soEspaco: soEspaco, prefixo: p ? p[1] : null, resto: p ? p[2].replace(/^\d{1,3}\s*[-.)]\s+(?=.*[A-Za-zÀ-ÿ])/, "") : null };
   }
   // tira o prefixo antes do número: some inteiro quando é fixo no disco (artista, álbum, "Lado A")
   // ou tem várias partes; se muda de faixa para faixa (coletânea), fica como "Artista - Música"
@@ -974,6 +976,9 @@
     bases.forEach(function (b) { if (b.prefixo) conta[norm(b.prefixo)] = (conta[norm(b.prefixo)] || 0) + 1; });
     bases.forEach(function (b) {
       if (!b.prefixo) return;
+      // sem hífen depois do número, pode ser título que começa com número ("Lenine - 24 Horas"): só tira
+      // quando o mesmo prefixo aparece em pelo menos metade das faixas
+      if (b.soEspaco && conta[norm(b.prefixo)] < Math.max(2, bases.length * 0.5)) return;
       var fixo = conta[norm(b.prefixo)] >= Math.max(2, bases.length * 0.3) || /\s[-–—]\s/.test(b.prefixo);
       b.nome = fixo ? b.resto : b.prefixo + " - " + b.resto;
     });
