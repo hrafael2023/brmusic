@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-17T21:09:50Z",
+"gerado": "2026-12-18T21:16:17Z",
 "semente": 2026,
 "albuns": [
 {
@@ -273805,6 +273805,22 @@
 "disco_id": "6f17c364",
 "artista": "Lulina",
 "disco": "Sinuosa",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "44a7b51d",
+"artista": "Graxa",
+"disco": "Bulugundinho",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "436bc4fb",
+"artista": "Pedro Lanches",
+"disco": "Pepo",
 "ano": 2026,
 "mb": null,
 "erro": null
