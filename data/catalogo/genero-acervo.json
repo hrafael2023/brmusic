@@ -44032,7 +44032,59 @@
 "genero": "feminino",
 "fonte": "nome (IBGE)",
 "estimativa": true
+},
+"Ane Êoketu & Fernanda Jacob": {
+"genero": "feminino",
+"fonte": "partes",
+"partes": [
+"feminino",
+"feminino"
+],
+"estimativa": true,
+"mulheres": true
+},
+"Antonia Adnet": {
+"genero": "feminino",
+"fonte": "nome (IBGE)",
+"estimativa": true
+},
+"Boca Livre & Joyce": {
+"genero": "misto",
+"fonte": "partes",
+"partes": [
+"grupo",
+"feminino"
+],
+"estimativa": true,
+"mulheres": true
+},
+"Gabri Colen": {
+"genero": "desconhecido"
+},
+"Joca Freire": {
+"genero": "masculino",
+"fonte": "nome (IBGE)",
+"estimativa": true
+},
+"Lírios do Sol": {
+"genero": "desconhecido"
+},
+"Rixa Neves": {
+"genero": "desconhecido"
+},
+"Salomão Habib & Valdecir Palhares": {
+"genero": "masculino",
+"fonte": "partes",
+"partes": [
+"masculino",
+"masculino"
+],
+"estimativa": true
+},
+"Samba de Coco Raizes de Arcoverde": {
+"genero": "grupo",
+"fonte": "musicbrainz"
 }
 },
-"gerado": "2026-12-16T19:35:35Z"
+"gerado": "2026-12-27T21:13:39Z"
 }

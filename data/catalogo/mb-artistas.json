@@ -65400,7 +65400,57 @@
 "inicio": null,
 "fim": null,
 "fonte": "musicbrainz-busca"
+},
+"Ane Êoketu & Fernanda Jacob": null,
+"Antonia Adnet": null,
+"Boca Livre & Joyce": {
+"mbid": "6fa56da3-9e74-4920-8c76-947a43dd7fab",
+"nome": "Boca Livre",
+"tipo": "Group",
+"pais": null,
+"genero_mb": null,
+"area": "Rio de Janeiro",
+"area_inicio": null,
+"inicio": "1978",
+"fim": null,
+"fonte": "musicbrainz-busca",
+"parcial": "Boca Livre",
+"uf": "Rio de Janeiro",
+"uf_via": "area-musicbrainz",
+"lugar": "Rio de Janeiro"
+},
+"Gabri Colen": null,
+"Joca Freire": null,
+"Lírios do Sol": null,
+"Rixa Neves": null,
+"Salomão Habib & Valdecir Palhares": {
+"mbid": "8d50bea9-a683-420d-b1d6-76eeeee0e3ca",
+"nome": "Salomão Habib",
+"tipo": "Person",
+"pais": null,
+"genero_mb": "male",
+"area": "Belém",
+"area_inicio": "Belém",
+"inicio": "1965-10-02",
+"fim": null,
+"fonte": "musicbrainz-busca",
+"parcial": "Salomão Habib",
+"uf": "Pará",
+"uf_via": "area-musicbrainz",
+"lugar": "Belém"
+},
+"Samba de Coco Raizes de Arcoverde": {
+"mbid": "5d52c8d7-9b2a-43f2-b766-5e0259b55059",
+"nome": "Samba de Coco Raízes de Arcoverde",
+"tipo": "Group",
+"pais": "BR",
+"genero_mb": null,
+"area": "Brazil",
+"area_inicio": null,
+"inicio": null,
+"fim": null,
+"fonte": "musicbrainz-busca"
 }
 },
-"gerado": "2026-12-16T19:35:33Z"
+"gerado": "2026-12-27T21:13:30Z"
 }

@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-18T21:16:17Z",
+"gerado": "2026-12-27T21:16:16Z",
 "semente": 2026,
 "albuns": [
 {
@@ -273821,6 +273821,257 @@
 "disco_id": "436bc4fb",
 "artista": "Pedro Lanches",
 "disco": "Pepo",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "b2f0d68b",
+"artista": "VA",
+"disco": "Hinos dos Maiores Times de Futebol",
+"ano": 2004,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "d59542cc",
+"artista": "VA",
+"disco": "Folia de Reis, Tradição e Fé",
+"ano": 2006,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "2c07eab7",
+"artista": "Ane Êoketu & Fernanda Jacob",
+"disco": "Maré Alta [EP]",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "328300c1",
+"artista": "Antonia Adnet",
+"disco": "Pra Dizer Sim",
+"ano": 2011,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "8564f007",
+"artista": "Boca Livre & Joyce",
+"disco": "Nossos Cantos",
+"ano": 2000,
+"mb": {
+"mbid": "4bc27823-7519-4ef6-9732-e87679e36777",
+"titulo": "Nossos Cantos",
+"primeiro_lancamento": "2001",
+"tipo": "Album",
+"ano_confere": false,
+"artista_mbid": "6fa56da3-9e74-4920-8c76-947a43dd7fab",
+"via": "discografia"
+},
+"erro": null
+},
+{
+"disco_id": "fdc4771c",
+"artista": "Cauby Peixoto",
+"disco": "Cauby Canta As Mulheres",
+"ano": 1999,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "03be392a",
+"artista": "Celso Adolfo",
+"disco": "Brasil Nome Vegetal",
+"ano": 1994,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "6da8f3f7",
+"artista": "Joca Freire",
+"disco": "Passarim Brasileiro",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "2c38ac08",
+"artista": "Jocy de Oliveira",
+"disco": "Illud Tempus",
+"ano": 2008,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "c6212ac6",
+"artista": "Oswaldo Montenegro",
+"disco": "A Aldeia dos Ventos",
+"ano": 1985,
+"mb": {
+"mbid": "47b9c87a-fde1-4c9b-88e5-67ea4dd87c10",
+"titulo": "Aldeia Dos Ventos",
+"primeiro_lancamento": "1985",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "bbd0c071-d9c4-465f-bb6c-0be9d7844d5d",
+"via": "discografia"
+},
+"erro": null
+},
+{
+"disco_id": "b933d777",
+"artista": "Salomão Habib & Valdecir Palhares",
+"disco": "Santa Maria",
+"ano": 2008,
+"mb": {
+"mbid": "62ee37d9-69e9-457e-bff8-4e41df7b0722",
+"titulo": "Santa Maria",
+"primeiro_lancamento": "2008-08-01",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "8d50bea9-a683-420d-b1d6-76eeeee0e3ca",
+"via": "discografia"
+},
+"erro": null
+},
+{
+"disco_id": "c8d6a6d0",
+"artista": "Samba de Coco Raizes de Arcoverde",
+"disco": "Toadas na Serra da Imaginação",
+"ano": 2026,
+"mb": {
+"mbid": "712b942b-efe1-4ef4-a5a4-2a7234525305",
+"titulo": "Toadas na Serra da Imaginação",
+"primeiro_lancamento": "2026-08-15",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "5d52c8d7-9b2a-43f2-b766-5e0259b55059"
+},
+"erro": null
+},
+{
+"disco_id": "d029fe10",
+"artista": "Seu Jorge",
+"disco": "Live At Montreux 2005",
+"ano": 2007,
+"mb": {
+"mbid": "800d2649-4f86-3830-a863-4cde524c6c83",
+"titulo": "Live at Montreux 2005",
+"primeiro_lancamento": "2007",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "c73d651d-87c9-4c5e-8abb-4ec9c4077241"
+},
+"erro": null
+},
+{
+"disco_id": "341c22a3",
+"artista": "Seu Jorge",
+"disco": "América Brasil Ao Vivo",
+"ano": 2009,
+"mb": {
+"mbid": "864fff9d-7abd-4abb-ba9a-f4ef8e47b10b",
+"titulo": "América Brasil ao vivo",
+"primeiro_lancamento": "2009-01-31",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "c73d651d-87c9-4c5e-8abb-4ec9c4077241"
+},
+"erro": null
+},
+{
+"disco_id": "f7acc349",
+"artista": "Sonia Santos",
+"disco": "Brasileirinha",
+"ano": 1982,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "fad421ae",
+"artista": "Sonia Santos",
+"disco": "Sorte",
+"ano": 1997,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "05acfde2",
+"artista": "Banda Aero",
+"disco": "Não-Me-Esqueças [EP]",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "7f0f0b0b",
+"artista": "Flora Matos",
+"disco": "FLOWRA FM - DISCO VOADOR 4",
+"ano": 2026,
+"mb": {
+"mbid": "d55736ca-4119-48e5-9c68-7a89caf0cb8b",
+"titulo": "FLOWRA FM - DISCO VOADOR 4",
+"primeiro_lancamento": "2026-09-25",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "e3803c76-102d-4279-bc19-ffdc8a840385"
+},
+"erro": null
+},
+{
+"disco_id": "a88bc8bc",
+"artista": "Gabri Colen",
+"disco": "Delírios de Mil Tentações",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "39db6477",
+"artista": "Lírios do Sol",
+"disco": "Caminho Solar",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "5550e501",
+"artista": "Rincon Sapiência",
+"disco": "Um Corpo Preto",
+"ano": 2026,
+"mb": {
+"mbid": "71376977-e4e5-487d-9c1d-2cb6b5f95a7d",
+"titulo": "Um Corpo Preto",
+"primeiro_lancamento": "2026-06-30",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "85b82432-7c63-45b1-81d4-c584efa26fe6"
+},
+"erro": null
+},
+{
+"disco_id": "b1d2c3e8",
+"artista": "Rixa Neves",
+"disco": "Tempo de Acelerar",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "24577da2",
+"artista": "Songy",
+"disco": "Sol em Hertz [EP]",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "6295725a",
+"artista": "Zudizilla",
+"disco": "Quintessência",
 "ano": 2026,
 "mb": null,
 "erro": null
