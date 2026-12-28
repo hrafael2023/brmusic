@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-27T21:16:16Z",
+"gerado": "2026-12-28T20:52:06Z",
 "semente": 2026,
 "albuns": [
 {
@@ -274072,6 +274072,82 @@
 "disco_id": "6295725a",
 "artista": "Zudizilla",
 "disco": "Quintessência",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "28176d44",
+"artista": "Roberto Carlos",
+"disco": "Roberto Carlos Canta a La Juventud",
+"ano": 1965,
+"mb": {
+"mbid": "4d7d9f2b-7f42-4d80-8325-b8f2e6b1f141",
+"titulo": "Roberto Carlos canta a la juventud",
+"primeiro_lancamento": "1965",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "e43f8c07-2d2e-47fd-8279-dc0e9880882c"
+},
+"erro": null
+},
+{
+"disco_id": "0d435aa9",
+"artista": "Roberto Carlos",
+"disco": "Canzoni Per Te",
+"ano": 1968,
+"mb": {
+"mbid": "d288dc69-fdd9-42da-92c1-a7f94305b3cb",
+"titulo": "Canzoni per te",
+"primeiro_lancamento": "1968",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "e43f8c07-2d2e-47fd-8279-dc0e9880882c"
+},
+"erro": null
+},
+{
+"disco_id": "5c340c97",
+"artista": "Roberto Carlos",
+"disco": "Io L'Amore E La Mia Solitudine",
+"ano": 1976,
+"mb": {
+"mbid": "cdb72fe8-47df-42c9-a601-74c8451a8791",
+"titulo": "Io l'amore e la mia solitudine",
+"primeiro_lancamento": "1976",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "e43f8c07-2d2e-47fd-8279-dc0e9880882c"
+},
+"erro": null
+},
+{
+"disco_id": "144609b4",
+"artista": "Roberto Carlos",
+"disco": "Mi Querido, Mi Viejo, Mi Amigo",
+"ano": 1979,
+"mb": {
+"mbid": "16616a56-d3bb-4d3f-be9e-d8cf2fb3c979",
+"titulo": "Mi Querido, Mi Viejo, Mi Amigo",
+"primeiro_lancamento": "1979",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "e43f8c07-2d2e-47fd-8279-dc0e9880882c"
+},
+"erro": null
+},
+{
+"disco_id": "d68e4349",
+"artista": "VA",
+"disco": "Goiânia Rock City",
+"ano": 2026,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "3a035a9b",
+"artista": "Escola do Flow",
+"disco": "Turma do Flow, Vol 1",
 "ano": 2026,
 "mb": null,
 "erro": null
