@@ -44094,7 +44094,34 @@
 "masculino",
 "desconhecido"
 ]
+},
+"Claudia Oliveira, Fernando Brant & Juarez Moreira": {
+"genero": "misto",
+"fonte": "partes",
+"partes": [
+"feminino",
+"masculino",
+"masculino"
+],
+"estimativa": true,
+"mulheres": true
+},
+"Salomão Habib & Valdeci Palhares": {
+"genero": "desconhecido",
+"partes": [
+"masculino",
+"desconhecido"
+]
+},
+"Tom Zé & Zé Miguel Wisnik": {
+"genero": "masculino",
+"fonte": "partes",
+"partes": [
+"masculino",
+"masculino"
+],
+"estimativa": true
 }
 },
-"gerado": "2026-12-30T02:02:47Z"
+"gerado": "2026-12-30T13:10:19Z"
 }

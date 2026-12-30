@@ -65452,7 +65452,40 @@
 "fonte": "musicbrainz-busca"
 },
 "Escola do Flow": null,
-"Hermelino e a Football Music": null
+"Hermelino e a Football Music": null,
+"Claudia Oliveira, Fernando Brant & Juarez Moreira": null,
+"Salomão Habib & Valdeci Palhares": {
+"mbid": "8d50bea9-a683-420d-b1d6-76eeeee0e3ca",
+"nome": "Salomão Habib",
+"tipo": "Person",
+"pais": null,
+"genero_mb": "male",
+"area": "Belém",
+"area_inicio": "Belém",
+"inicio": "1965-10-02",
+"fim": null,
+"fonte": "musicbrainz-busca",
+"parcial": "Salomão Habib",
+"uf": "Pará",
+"uf_via": "area-musicbrainz",
+"lugar": "Belém"
 },
-"gerado": "2026-12-30T02:02:45Z"
+"Tom Zé & Zé Miguel Wisnik": {
+"mbid": "9f284484-c949-4199-8741-aba416a497a8",
+"nome": "Tom Zé",
+"tipo": "Person",
+"pais": "BR",
+"genero_mb": "male",
+"area": "Brazil",
+"area_inicio": "Irará",
+"inicio": "1936-10-11",
+"fim": null,
+"fonte": "musicbrainz-busca",
+"parcial": "Tom Zé",
+"uf": "Bahia",
+"uf_via": "area-musicbrainz",
+"lugar": "Irará"
+}
+},
+"gerado": "2026-12-30T13:10:13Z"
 }

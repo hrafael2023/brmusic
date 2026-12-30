@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-30T02:04:04Z",
+"gerado": "2026-12-30T13:13:32Z",
 "semente": 2026,
 "albuns": [
 {
@@ -274158,7 +274158,388 @@
 "disco": "Como Essa Mulher",
 "ano": 1984,
 "mb": null,
-"erro": "consulta falhou"
+"erro": null
+},
+{
+"disco_id": "401bc34c",
+"artista": "Tom Zé",
+"disco": "Compacto RCA [SINGLE]",
+"ano": 1965,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "a6896055",
+"artista": "Tom Zé",
+"disco": "Compacto Rozemblit [SINGLE]",
+"ano": 1968,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "130228cc",
+"artista": "Tom Zé",
+"disco": "Compacto Som Maior [SINGLE]",
+"ano": 1969,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "5cf746e2",
+"artista": "Tom Zé",
+"disco": "Tom Zé no V Festival de Música Popular Brasileira (TV Record) [SINGLE]",
+"ano": 1969,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "836b2276",
+"artista": "Tom Zé",
+"disco": "Compacto RGE [SINGLE]",
+"ano": 1970,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "ed8d2d2b",
+"artista": "Tom Zé",
+"disco": "Compacto Continental (Se o Caso é Chorar) [SINGLE]",
+"ano": 1972,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "2f8bf02a",
+"artista": "Tom Zé",
+"disco": "Compacto Continental [SINGLE]",
+"ano": 1973,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "37d8e3c6",
+"artista": "Tom Zé",
+"disco": "Compacto Continental (& Odair Cabeça de Poeta) [SINGLE]",
+"ano": 1974,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "c98c9cf3",
+"artista": "Tom Zé",
+"disco": "Compacto Continental (& Tiago Araripe) [SINGLE]",
+"ano": 1974,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "e9ab1d44",
+"artista": "Tom Zé",
+"disco": "Compacto Continental [SINGLE]",
+"ano": 1975,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "9b4f5f93",
+"artista": "Tom Zé",
+"disco": "Imprensa Cantada [EP]",
+"ano": 1999,
+"mb": {
+"mbid": "f0f0cd4f-58ac-380a-926f-5b5503e41171",
+"titulo": "Imprensa cantada",
+"primeiro_lancamento": "2003",
+"tipo": "Album",
+"ano_confere": false,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "098dff94",
+"artista": "Tom Zé",
+"disco": "Danç-Êh-Sá, Dança Dos Herdeiros Do Sacrifício, O Fim Da Canção, Ao Vivo",
+"ano": 2007,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "c0e2f6a6",
+"artista": "Salomão Habib & Valdeci Palhares",
+"disco": "Santa Maria",
+"ano": 2009,
+"mb": {
+"mbid": "62ee37d9-69e9-457e-bff8-4e41df7b0722",
+"titulo": "Santa Maria",
+"primeiro_lancamento": "2008-08-01",
+"tipo": "Album",
+"ano_confere": false,
+"artista_mbid": "8d50bea9-a683-420d-b1d6-76eeeee0e3ca",
+"via": "discografia"
+},
+"erro": null
+},
+{
+"disco_id": "5796f3de",
+"artista": "Claudia Oliveira, Fernando Brant & Juarez Moreira",
+"disco": "Horizons, A Lua Luara",
+"ano": 2003,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "c137dc87",
+"artista": "Tom Zé",
+"disco": "Tom Zé",
+"ano": 1968,
+"mb": {
+"mbid": "d3c9cb06-901b-3a21-8d05-fd0fc731209b",
+"titulo": "Tom Zé",
+"primeiro_lancamento": "1968",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "4d306a97",
+"artista": "Tom Zé",
+"disco": "Jeitinho Dela [SINGLE]",
+"ano": 1969,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "6ef74a3a",
+"artista": "Tom Zé",
+"disco": "Você Gosta [SINGLE]",
+"ano": 1969,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "a68f119b",
+"artista": "Tom Zé",
+"disco": "Tom Zé",
+"ano": 1970,
+"mb": {
+"mbid": "d3c9cb06-901b-3a21-8d05-fd0fc731209b",
+"titulo": "Tom Zé",
+"primeiro_lancamento": "1968",
+"tipo": "Album",
+"ano_confere": false,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "36276bf4",
+"artista": "Tom Zé",
+"disco": "Jimmy, Renda-Se [SINGLE]",
+"ano": 1971,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "63af9132",
+"artista": "Tom Zé",
+"disco": "Silêncio de Nós Dois [SINGLE]",
+"ano": 1971,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "459f39e2",
+"artista": "Tom Zé",
+"disco": "Se o Caso é Chorar",
+"ano": 1972,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "7bc16671",
+"artista": "Tom Zé",
+"disco": "Todos os Olhos",
+"ano": 1973,
+"mb": {
+"mbid": "00c8ac77-2a2e-3c52-ac15-77c052d873cb",
+"titulo": "Todos os olhos",
+"primeiro_lancamento": "1973-04-13",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "af1b3236",
+"artista": "Tom Zé",
+"disco": "Estudando o Samba",
+"ano": 1975,
+"mb": {
+"mbid": "27102f2d-238e-3d58-aaa0-6879eca06596",
+"titulo": "Estudando o samba",
+"primeiro_lancamento": "1976",
+"tipo": "Album",
+"ano_confere": false,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "65161d8d",
+"artista": "Tom Zé",
+"disco": "Correio da Estação do Brás",
+"ano": 1978,
+"mb": {
+"mbid": "a191ba8f-3231-4897-bdc2-031ef2089603",
+"titulo": "Correio da Estação do Brás",
+"primeiro_lancamento": "1978",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "63afa0c1",
+"artista": "Tom Zé",
+"disco": "The Best of Tom Zé",
+"ano": 1990,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "81278cf9",
+"artista": "Tom Zé",
+"disco": "The Hips of Tradition",
+"ano": 1992,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "1272fced",
+"artista": "Tom Zé",
+"disco": "20 Preferidas",
+"ano": 1997,
+"mb": {
+"mbid": "d6dcd99a-2023-4fff-a1e1-84c4f149a7b6",
+"titulo": "20 Preferidas",
+"primeiro_lancamento": "2002",
+"tipo": "Album",
+"ano_confere": false,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "e1841812",
+"artista": "Tom Zé",
+"disco": "Com Defeito de Fabricação",
+"ano": 1998,
+"mb": {
+"mbid": "d7b7637e-87d9-4cd3-b091-e91db3aecfe2",
+"titulo": "Com defeito de fabricação",
+"primeiro_lancamento": "1998",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "5c16aace",
+"artista": "Tom Zé",
+"disco": "Postmodern Platos",
+"ano": 1999,
+"mb": {
+"mbid": "7291e8bd-2831-3930-9ce4-028942522d4a",
+"titulo": "Postmodern Platos",
+"primeiro_lancamento": "1998",
+"tipo": "Album",
+"ano_confere": false,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "f59ce92c",
+"artista": "Tom Zé",
+"disco": "Jogos de Armar (Faça Você Mesmo)",
+"ano": 2000,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "eee4ad79",
+"artista": "Tom Zé",
+"disco": "Imprensa Cantada",
+"ano": 2003,
+"mb": {
+"mbid": "f0f0cd4f-58ac-380a-926f-5b5503e41171",
+"titulo": "Imprensa cantada",
+"primeiro_lancamento": "2003",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "3e8f62f7",
+"artista": "Tom Zé",
+"disco": "Danç-Êh-Sá, Dança Dos Herdeiros Do Sacrifício, 7 Caymianas Para O Fim Da Canção",
+"ano": 2006,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "204f5a85",
+"artista": "Tom Zé",
+"disco": "USP X Governo [SINGLE]",
+"ano": 2015,
+"mb": {
+"mbid": "f9b7d50d-053f-41ba-9952-84b6c76dd107",
+"titulo": "USP X Governo",
+"primeiro_lancamento": "2015-07-24",
+"tipo": "Single",
+"ano_confere": true,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8"
+},
+"erro": null
+},
+{
+"disco_id": "46d13164",
+"artista": "Tom Zé",
+"disco": "Canções Eróticas De Ninar, Para Dançar O Sobe Ni Mim, Urgência Didática",
+"ano": 2016,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "43472775",
+"artista": "Tom Zé",
+"disco": "Estudando o Dub (& Lee 'Scratch' Perry, Digitaldubs) [SINGLE]",
+"ano": 2017,
+"mb": null,
+"erro": null
+},
+{
+"disco_id": "d1e9c07a",
+"artista": "Tom Zé & Zé Miguel Wisnik",
+"disco": "Parabelo",
+"ano": 1997,
+"mb": {
+"mbid": "13edcecf-0328-3930-adb6-a622307c4457",
+"titulo": "Parabelo",
+"primeiro_lancamento": "1997-09-01",
+"tipo": "Album",
+"ano_confere": true,
+"artista_mbid": "9f284484-c949-4199-8741-aba416a497a8",
+"via": "discografia"
+},
+"erro": null
 }
 ],
 "artistas": {}
