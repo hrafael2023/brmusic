@@ -42,6 +42,10 @@ def inteiro(v: str):
     return int(v) if v.isdigit() else None
 
 
+def chave(estilo, artista, ano, disco):
+    return tuple(unicodedata.normalize("NFC", str(x or "")).lower() for x in (estilo, artista, ano, disco))
+
+
 def main():
     texto = baixar()
     linhas = list(csv.reader(io.StringIO(texto)))
@@ -50,20 +54,42 @@ def main():
     if [c.strip() for c in cab[:6]] != esperado:
         sys.exit(f"Cabeçalho inesperado na aba MUSICBR: {cab[:6]}")
 
-    discos, vistos = [], {}
+    # Ids já publicados, por nome composto (NFC): se só a forma dos acentos mudou na planilha (NFD → NFC),
+    # o disco continua com o mesmo id e não perde músicas, durações, playlists e links.
+    try:
+        with open(SAIDA, encoding="utf-8") as f:
+            antigos = json.load(f)["discos"]
+    except (FileNotFoundError, json.JSONDecodeError):
+        antigos = []
+    publicados = {}
+    for a in antigos:
+        publicados.setdefault(chave(a[1], a[3], a[4], a[5]), []).append(a[0])
+
+    preparados = []
     for l in dados:
         l = (l + [""] * 6)[:6]
         estilo, letra, artista, ano, disco, n = (c.strip() for c in l)
         if not artista and not disco:
             continue
         base = hashlib.sha1(f"{estilo}|{artista}|{ano}|{disco}".lower().encode()).hexdigest()[:8]
-        vistos[base] = vistos.get(base, 0) + 1
-        did = base if vistos[base] == 1 else f"{base}-{vistos[base]}"
         # o Mac grava acentos separados da letra (NFD); a planilha mistura as duas formas e o mesmo artista
-        # aparecia duas vezes no site. Os nomes vão compostos (NFC); o id acima segue com o texto original
-        # para não mudar links, playlists e o inventário.
+        # aparecia duas vezes no site. Os nomes vão compostos (NFC).
         estilo, letra, artista, disco = (unicodedata.normalize("NFC", x) for x in (estilo, letra, artista, disco))
-        discos.append([did, estilo, letra, artista, inteiro(ano), disco, inteiro(n)])
+        fila = publicados.get(chave(estilo, artista, inteiro(ano), disco))
+        did = fila.pop(0) if fila else None
+        preparados.append((did, base, [estilo, letra, artista, inteiro(ano), disco, inteiro(n)]))
+
+    # os discos novos recebem um id que nenhum outro usa
+    usados = {did for did, _, _ in preparados if did}
+    discos = []
+    for did, base, campos in preparados:
+        if not did:
+            did, k = base, 1
+            while did in usados:
+                k += 1
+                did = f"{base}-{k}"
+            usados.add(did)
+        discos.append([did, *campos])
 
     novo = {"colunas": ["id", "estilo", "letra", "artista", "ano", "disco", "musicas"], "discos": discos}
 
