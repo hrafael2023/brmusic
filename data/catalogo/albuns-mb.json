@@ -1,5 +1,5 @@
 {
-"gerado": "2026-12-28T20:52:06Z",
+"gerado": "2026-12-30T02:04:04Z",
 "semente": 2026,
 "albuns": [
 {
@@ -274151,6 +274151,14 @@
 "ano": 2026,
 "mb": null,
 "erro": null
+},
+{
+"disco_id": "3a9b492e",
+"artista": "Hermelino e a Football Music",
+"disco": "Como Essa Mulher",
+"ano": 1984,
+"mb": null,
+"erro": "consulta falhou"
 }
 ],
 "artistas": {}
